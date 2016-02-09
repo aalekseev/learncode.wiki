@@ -2,7 +2,9 @@
 
 - [test](test)
 
+
 # Models
+
 
 ## Model class
 
@@ -36,7 +38,9 @@ add url for restful api to model class
 ```
 var TodoItem = Backbone.Model.extend({ urlRoot: '/todos' });
 ```
+
 ## Model class instance
+
 model class instance
 ```
 var todoItem = new TodoItem(
@@ -51,15 +55,19 @@ model class instance with fetched data from urlRoot
 ```
 var todoItem = new TodoItem({ id: 1 });
 ```
+
 ## Model instance methods
+
 ### Get
 ```
 todoItem.get('description');
 ```
+
 ### Set
 ```
 todoItem.set('description', 'What the world needs now');
 ```
+
 ### Fetch
 specify url to get data for model
 ```
@@ -72,6 +80,7 @@ todoItem.fetch();
 if urlRoot is specified **GET /todos/1**
 
 else if .url **GET /todo**
+
 ### Save
 **.save()** - for sync with server
 
@@ -79,29 +88,129 @@ else if .url **GET /todo**
 ```
 todoItem.save();
 ```
+
 ### Destroy
 destroy item - **DELETE /todos/2**
 
 `todoItem.destroy();`
+
 ### JSON
 get JSON from model
 ```
 todoItem.toJSON();
 ```
+
+
 # Collections
+
+
 create Collection class
 ```
 var ItemsCollection = Backbone.Collection.extend({ model: TodoItem });
 ```
 create instance of collection
 ```
-var Items = new ItemsCollection();
+var items = new ItemsCollection();
+```
+get number of models
+```
+items.length;
 ```
 add item to collection
 ```
-Items.add(todoItem);
+items.add(todoItem);
 ```
+get model instance at index 0
+```
+items.at(0);
+```
+get model instance by id
+```
+items.get(1);
+```
+remove model instance
+```
+items.remove(todoItem1);
+```
+
+## Bulk adding
+
+### Reset method
+```
+var todos = [
+    { description: 'Pick up milk', status: 'incomplete' },
+    { description: 'Get a car wash', status: 'incomplete' },
+    { description: 'Learn Backbone', status: 'incomplete' },
+];
+items.reset(todos);
+
+### Fetch method
+```
+var items = Bakbone.Collection.extend({ url: '/todos' });
+items.fetch();
+```
+
+### Collection events
+listen for an event on a collection
+```
+items.on('event-name', function(){
+    alert('event-name happened!');
+});
+```
+run the event
+```
+items.trigger('event-name');
+```
+special events for collections
+```
+// triggers when .fetch or .reset is called
+items.on('reset', doNothing);
+```
+make action without triggering
+```
+items.fetch({ silent: true });
+items.reset({ silent: true });
+```
+remove event listener
+```
+items.off('reset', doNothing);
+```
+More special events:
+```
+add       when model is added to collection
+remove    when model is removed from collection
+reset     when model reset or fetched
+```
+Also you can listen to all model events
+```
+change, change: <attr>, destroy, sync, error, all
+```
+Events triggered on a model in a collection will also be triggered on the collection
+
+### Iterations
+alert each model description
+```
+items.forEach(function(todoItem){
+    alert(todoItem.get('description'));
+});
+```
+build an array of descriptions
+```
+items.map(function(todoItem){
+    return todoItem.get('description');
+});
+```
+filter models by some criteria and return array of items that are incomplete
+```
+items.filter(function(todoItem){
+    return todoItem.get('status') === 'incomplete';
+});
+[list of all iteration methods by Underscore library](http://documentcloud.github.com/backbone/#Collection-Underscore-Methods)
+
+
 # Views
+
+
 simple view
 ```
 // simpleView.el == '<div></div>
