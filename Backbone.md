@@ -340,6 +340,7 @@ Items.each(function(item){
     $('#table-body').append('<tr>');
 });
 ```
+
 # Events
 To listen for an event on a model
 ```
@@ -367,7 +368,7 @@ remove event listener
 ```
 todoItem.off('change', doNothing);
 ```
-built-in Events
+### Built-in Events
 ```
 change           when attribute is modified
 change:<attr>    listen for a change on particular attribute
@@ -375,4 +376,136 @@ destroy          when model destroyed
 sync             when sync with server
 error            when model save or validation fails
 all              Any triggered event
+```
+### Custom Events
+```
+var TodoList = new Backbone.Collection.extend({
+    initialize: function(){
+    this.on('remove', this.hideModel);
+},
+hideModel: function(model){
+    model.trigger('hide');
+}
+});
+```
+
+# Collections & Views
+```
+var TodoListView = Backbone.View.extend({});
+var todoListView = new TodoListView({ collection: items }); 
+// first ver
+render: function(){
+    this.collection.forEach(function(todoItem){
+        var todoView = new TodoView({ model: todoItem });
+        this.$el.append(todoView.render().el);
+    });
+}
+// ver two
+render: function(){
+    this.collection.forEach(this.addOne, this);
+}
+addOne: function(todoItem){
+    var todoView = new TodoView({ model: todoItem });
+    this.$el.append(todoView.render().el);
+}
+// updating view after actions with model
+initialize: function(){
+    this.collection.on('add', this.addOne, this);
+    this.collection.on('reset', this.addAll, this);
+    // custom event
+    this.collection.on('hide', this.remove, this);
+}
+addAll: function(){
+    this.collection.forEach(this.addOne, this);
+}
+```
+
+# Routers and History!
+
+map URL to action
+```
+// '<url>': '<action>'
+var router = new Backbone.Router({
+    routes: { 'todos': 'index' },
+    index: function(){
+
+    }
+});
+```
+routes match parameter parts
+```
+var router = new Backbone.Router({
+    router: { 'todos/:id': 'show' },
+    show: function(id){
+
+    }
+});
+```
+Examples
+```
+matcher              | url                  | params
+search/:query        | search/ruby          | query='ruby'
+search/:query/p:page | search/ruby/p2       | query='ruby', page=2
+folder/:name-:mode   | folder/foo-r         | name='foo', mode='r'
+file/*path           | file/hello/world.txt | path='hello/world.txt'
+```
+## Triggering routes
+using navigate
+```
+route.navigate('todos/1', {
+    trigger: true,
+});
+## History
+pushState off
+```
+Backbone.history.start({ pushState: true });
+```
+define router class
+```
+var TodoRouter = Backbone.Router.extend({
+    routes: {
+        "": "index",
+        "todos/:id": "show"
+    },
+    index: function(){
+        this.todoList.fetch();
+    },
+    show: function(id){
+        this.todoList.focusOnTodoItem(id);
+    },
+    initialize: function(options){
+        this.todoList = options.todoList;
+    }
+});
+instance of router class
+```
+var todoList = new TodoList();
+var TodoApp = new TodoRouter({todoList: todoList});
+```
+
+# App organization
+```
+var TodoApp = new (Backbone.Router.extend({
+    routes: { "": "index", "todos/:id": "show" },
+    initialize: function(){
+        this.todoList = new TodoList();
+        this.todosView = new TodoListView({ collection: this.todoList });
+        $('#app').append(this.todosView.el);
+    },
+    start: function(){
+        Backbone.history.start({ pushState: true });
+    },
+    index: function(){
+        this.todoList.fetch();
+    },
+    show: function(id){
+        this.todoList.focusOnTodoItem(id);
+    }
+}));
+```
+start an app
+```
+$(document).ready(function(){
+    $(function(){ TodoApp.start() });
+});
 ```
