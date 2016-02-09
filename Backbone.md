@@ -124,7 +124,7 @@ get model instance at index 0
 ```
 items.at(0);
 ```
-get model instance by id
+get model instancae by id
 ```
 items.get(1);
 ```
@@ -143,7 +143,7 @@ var todos = [
     { description: 'Learn Backbone', status: 'incomplete' },
 ];
 items.reset(todos);
-
+```
 ### Fetch method
 ```
 var items = Bakbone.Collection.extend({ url: '/todos' });
@@ -205,6 +205,7 @@ filter models by some criteria and return array of items that are incomplete
 items.filter(function(todoItem){
     return todoItem.get('status') === 'incomplete';
 });
+```
 [list of all iteration methods by Underscore library](http://documentcloud.github.com/backbone/#Collection-Underscore-Methods)
 
 
