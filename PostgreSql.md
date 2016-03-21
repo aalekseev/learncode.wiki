@@ -1,0 +1,2 @@
+create user superuser with password 'password';
+create database my_database with encoding='utf8' owner = superuser;
