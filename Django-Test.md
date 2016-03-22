@@ -57,6 +57,7 @@ SmokeTest - if it doesnot smoke, then it is allright
             self.assertEquals(15, accountAmount)
 
 [factory boy](https://github.com/dnerdy/factory_boy)
+
     import factory
     from models import MyUser
     class UserFactory(factory.Factory):
