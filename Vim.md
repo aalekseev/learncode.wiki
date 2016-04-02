@@ -1,0 +1,1 @@
+`:so ~/.vimrc` reload config without exiting vim
