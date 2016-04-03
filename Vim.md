@@ -7,6 +7,7 @@
 - [gcmt/breeze](https://github.com/gcmt/breeze.vim) - something with html jumping
 - [shougo/unite](https://github.com/Shougo/unite.vim) like ctrlp but with settings
 - [klen/python-mode](https://github.com/klen/python-mode) python for vim
+- [scrooloose/syntastic](https://github.com/scrooloose/syntastic) syntax checking for vim
 
 ## Keybinds
 - `:so ~/.vimrc` reload config without exiting vim
