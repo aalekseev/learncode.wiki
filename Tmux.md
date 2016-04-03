@@ -1,0 +1,7 @@
+- `C-b "` split horisontally
+- `C-b %` split vertically
+- `C-b d` end session
+- `tmux kill-session -t 0` kill session #0
+- `C-b arrows` select window
+- `C-b w` list of windows
+- `C-b ?` list of all hotkeys
