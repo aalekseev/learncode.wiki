@@ -6,6 +6,7 @@
 - [tpope/vim-surround](https://github.com/tpope/vim-surround) - highlight parent brackets
 - [gcmt/breeze](https://github.com/gcmt/breeze.vim) - something with html jumping
 - [shougo/unite](https://github.com/Shougo/unite.vim) like ctrlp but with settings
+- [klen/python-mode](https://github.com/klen/python-mode) python for vim
 
 ## Keybinds
 - `:so ~/.vimrc` reload config without exiting vim
