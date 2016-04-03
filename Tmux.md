@@ -3,9 +3,14 @@
 - `C-b %` split vertically
 - `C-b d` end session
 - `tmux kill-session -t 0` kill session #0
-- `C-b arrows` select window
+- `C-b <arrow>` select window
 - `C-b w` list of windows
 - `C-b ?` list of all hotkeys
+- `C-b z` fullscreen pane
+- `C-b c` add new window
+- `C-b <window number>` jump to window
+- `tmux attach -t 0` attach to seesion
+
 
 ## Tmuxinator
 `tmuxinator new proj` create a new proj.yml file and jump to it with vim
