@@ -9,9 +9,25 @@
 - [klen/python-mode](https://github.com/klen/python-mode) python for vim
 - [scrooloose/syntastic](https://github.com/scrooloose/syntastic) syntax checking for vim
 
+***
+[carlhuda/janus](https://github.com/carlhuda/janus) Supercharged vim
+
 ## Keybinds
 - `:so ~/.vimrc` reload config without exiting vim
 - `gu` convert to small caps
 - `}` move to end of paragraph
 - `>` increase indent
 - `~` swap case (on this letter)
+
+## .vimrc
+Recommended settings for syntatyc from syntatic
+
+    set statusline+=%#warningmsg#
+    set statusline+=%{SyntasticStatuslineFlag()}
+    set statusline+=%*
+    
+    let g:syntastic_always_populate_loc_list = 1
+    let g:syntastic_auto_loc_list = 1
+    let g:syntastic_check_on_open = 1
+    let g:syntastic_check_on_wq = 0
+
