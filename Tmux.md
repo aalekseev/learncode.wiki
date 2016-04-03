@@ -14,3 +14,10 @@
 ### custom layout
 `tmux list-windows`
 `layout: bb62,159x48,0,0{79x48,0,0,79x48,80,0}`
+
+### pass args to project
+    # ~/.tmuxinator/project.yml
+    
+    name: project
+    root: ~/<%= @args[0] %>
+
