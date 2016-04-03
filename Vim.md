@@ -1,1 +1,4 @@
-`:so ~/.vimrc` reload config without exiting vim
+- `:so ~/.vimrc` reload config without exiting vim
+- `gu` convert to small caps
+- `}` move to end of paragraph
+- `>` increase indent
