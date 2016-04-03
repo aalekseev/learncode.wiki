@@ -1,3 +1,13 @@
+## Books
+- [vim galore](https://github.com/mhinz/vim-galore)
+- [why vim](http://www.viemu.com/a-why-vi-vim.html)
+
+## Plugins
+- [tpope/vim-surround](https://github.com/tpope/vim-surround) - highlight parent brackets
+- [gcmt/breeze](https://github.com/gcmt/breeze.vim) - something with html jumping
+- [shougo/unite](https://github.com/Shougo/unite.vim) like ctrlp but with settings
+
+## Keybinds
 - `:so ~/.vimrc` reload config without exiting vim
 - `gu` convert to small caps
 - `}` move to end of paragraph
