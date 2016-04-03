@@ -10,6 +10,7 @@
 - `C-b c` add new window
 - `C-b <window number>` jump to window
 - `tmux attach -t 0` attach to seesion
+- `C-b ,` rename current window
 
 
 ## Tmuxinator
