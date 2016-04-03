@@ -26,3 +26,12 @@
     name: project
     root: ~/<%= @args[0] %>
 
+## .tmux.conf
+switch between windows(panes?) with vim keys
+
+    set-window-option -g mode-keys vi
+    bind h select-pane -L
+    bind j select-pane -D
+    bind k select-pane -U
+    bind l select-pane -R
+
