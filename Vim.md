@@ -9,6 +9,8 @@
 - [klen/python-mode](https://github.com/klen/python-mode) python for vim
 - [scrooloose/syntastic](https://github.com/scrooloose/syntastic) syntax checking for vim
 - [tpope/vim-fugitive](https://github.com/tpope/vim-fugitive) git for vim (?)
+- [nvie/vim-flake8]() flake8 for vim
+
 
 ***
 [carlhuda/janus](https://github.com/carlhuda/janus) Supercharged vim
@@ -19,6 +21,10 @@
 - `}` move to end of paragraph
 - `>` increase indent
 - `~` swap case (on this letter)
+- `:sv <filename>` split layout vertically
+- `:vs <filename>` split layout horisontally
+- `:ls` list items in buffer
+
 
 ## .vimrc
 Recommended settings for syntatyc from syntatic
@@ -31,4 +37,19 @@ Recommended settings for syntatyc from syntatic
     let g:syntastic_auto_loc_list = 1
     let g:syntastic_check_on_open = 1
     let g:syntastic_check_on_wq = 0
+
+specify areas for new file
+
+    set splitbelow
+    set splitright
+
+remap keys to switch between split screen in one keystroke
+
+    "split navigations
+    nnoremap <C-J> <C-W><C-J>
+    nnoremap <C-K> <C-W><C-K>
+    nnoremap <C-L> <C-W><C-L>
+    nnoremap <C-H> <C-W><C-H>
+
+mark extraspaces as red `au BufRead,BufNewFile *.py,*.pyw,*.c,*.h match BadWhitespace /\s\+$/`
 
