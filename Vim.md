@@ -2,3 +2,4 @@
 - `gu` convert to small caps
 - `}` move to end of paragraph
 - `>` increase indent
+- `~` swap case (on this letter)
