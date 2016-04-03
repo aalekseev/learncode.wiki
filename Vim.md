@@ -8,6 +8,7 @@
 - [shougo/unite](https://github.com/Shougo/unite.vim) like ctrlp but with settings
 - [klen/python-mode](https://github.com/klen/python-mode) python for vim
 - [scrooloose/syntastic](https://github.com/scrooloose/syntastic) syntax checking for vim
+- [tpope/vim-fugitive](https://github.com/tpope/vim-fugitive) git for vim (?)
 
 ***
 [carlhuda/janus](https://github.com/carlhuda/janus) Supercharged vim
