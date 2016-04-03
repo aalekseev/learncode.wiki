@@ -11,6 +11,10 @@
 - `C-b <window number>` jump to window
 - `tmux attach -t 0` attach to seesion
 - `C-b ,` rename current window
+- `C-b { or }` swap pane
+- `tmux source-file ~/.tmux.conf` reload conf file
+- `tmux new -s airbrake && tmux attach -t airbrake` name session and attach to it
+- `C-b x` kill window
 
 
 ## Tmuxinator
@@ -35,4 +39,17 @@ switch between windows(panes?) with vim keys
     bind j select-pane -D
     bind k select-pane -U
     bind l select-pane -R
+
+thoughtrobot .file
+
+    # improve colors
+    set -g default-terminal "screen-256color"
+    
+    # soften status bar color from harsh green to light gray
+    set -g status-bg '#666666'
+    set -g status-fg '#aaaaaa'
+    
+    # remove administrative debris (session name, hostname, time) in status bar
+    set -g status-left ''
+    set -g status-right ''
 
