@@ -6,9 +6,11 @@
 - `C-b arrows` select window
 - `C-b w` list of windows
 - `C-b ?` list of all hotkeys
+
 ## Tmuxinator
 `tmuxinator new proj` create a new proj.yml file and jump to it with vim
 `tmuxinator start [project] [params]` start new tmuxinator session with params or without
+
 ### custom layout
 `tmux list-windows`
 `layout: bb62,159x48,0,0{79x48,0,0,79x48,80,0}`
