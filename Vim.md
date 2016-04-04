@@ -10,6 +10,7 @@
 - [scrooloose/syntastic](https://github.com/scrooloose/syntastic) syntax checking for vim
 - [tpope/vim-fugitive](https://github.com/tpope/vim-fugitive) git for vim (?)
 - [nvie/vim-flake8]() flake8 for vim
+- [tpope/vim-surround](https://github.com/tpope/vim-surround) ci" on steroids
 
 
 ***
