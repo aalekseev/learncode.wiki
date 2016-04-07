@@ -19,7 +19,7 @@
 ## Keybinds
 - `:so ~/.vimrc` reload config without exiting vim
 - `gu` convert to small caps
-- `}` move to end of paragraph
+- `}` move to end of paragraph, `{` move to start of a paragraph
 - `>` increase indent
 - `~` swap case (on this letter)
 - `:sv <filename>` split layout vertically
@@ -29,6 +29,9 @@
 - `fo` jump to next occurance of o character
 - `30i-<esc>` print 30 times -
 - `*` find next occurance of word, `#` find prev occurance of word
+- `i` incert mode in current position, `I` insert mode from start of string, `A` insert mode at end of string
+- `shift + r` switch to replace mode
+- `ctrl + ww` switch to the next split
 
 
 
