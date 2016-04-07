@@ -25,6 +25,11 @@
 - `:sv <filename>` split layout vertically
 - `:vs <filename>` split layout horisontally
 - `:ls` list items in buffer
+- `%` jump to the matching bracket
+- `fo` jump to next occurance of o character
+- `30i-<esc>` print 30 times -
+- `*` find next occurance of word, `#` find prev occurance of word
+
 
 
 ## .vimrc
