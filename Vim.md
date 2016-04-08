@@ -32,6 +32,9 @@
 - `i` incert mode in current position, `I` insert mode from start of string, `A` insert mode at end of string
 - `shift + r` switch to replace mode
 - `ctrl + ww` switch to the next split
+- `c2w` delete and insert
+- `inoremap jj <Esc>` or better nnoremap capsloc to be escape
+- `q/` list of recent searches, olso `@` might help either
 
 
 
