@@ -133,3 +133,63 @@ Containers has business logic in it. and render state is for rendering ui
     }
   })
 
+## Set initial state
+
+    var Login = React.createClass({
+        getInitialState: function () {
+            return {
+              email: '',
+              password: ''
+            }
+        },
+        render: function () {
+            ...
+        }
+    })
+
+## Get some data from Ajax when component is mounted
+
+    var FriendsList = React.createClass({
+        componentDidMount: function () {
+            return Axios.get(this.props.url).then(this.props.callback)
+        },
+        render: function () {
+            ...
+        }
+    })
+
+## Setup listeners
+
+    var FriendsList = React.createClass({
+        componentDidMount: function () {
+            ref.on('value', function (snapshot) {
+                this.setState({
+                friends: snapshot.val()
+            })
+        })
+    },
+    render: function () {
+        ...
+    }
+    })
+
+## Remove any listeners (teardown)
+
+    var FriendsList = React.createClass({
+        componentWillUnmount: function () {
+            ref.off()
+        },
+        render: function () {
+            ...
+        }
+    })
+
+## Get access to router from component
+
+    var CM = React.createClass({
+        contextTypes: {
+            router: React.PropsTypes.object.isRequired
+        },
+        render:
+            ....
+    });
