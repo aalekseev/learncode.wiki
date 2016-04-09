@@ -55,11 +55,17 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
 
 ## Stainless Functional Component
 
+if component only rendering UI it can be rewriten as function
+
     function HelloWorld (props) {
         return (
               <div>Hello {props.name}</div>
         )
     }
+
+    HelloWorld.PropTypes = {
+        username: PropTypes.string.isRequired
+    };
 
     ReactDOM.render(<HelloWorld name='Tyler' />, document.getElementById('app'))
 
