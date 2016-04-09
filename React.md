@@ -193,3 +193,15 @@ Containers has business logic in it. and render state is for rendering ui
         render:
             ....
     });
+
+`this.context.router.push({pathname: '/buttle', query: {someProp: 1, anotherProp: 2}})`
+
+## Loader
+
+    var CM = React.createClass({
+        getInitialState: function(){
+            return {
+                isLoading: true,
+            }
+        },
+    });
