@@ -11,7 +11,7 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
 
 ## Router
 
-    `npm install --save react-router`
+`npm install --save react-router`
 
     <Router history={hashHistory}>
         <Route path="/" component={Main}>
