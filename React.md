@@ -25,8 +25,8 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
         Home = require('../components/Home');
     var routes = (
         <Router history={hashHistory}>
-            <Route path="/" component={Main}>
-                <IndexRoute component={Home}/>
+            <Route path="/" component={Main}> // this component will be on all pages
+                <IndexRoute component={Home}/> // this route will if route not match anything listing below
                 <Route path="playerOne" component={PromptContainer}/>
                 <Route path="playerTwo/:playerOne" component={PromptContainer}/>
                 ... etc
