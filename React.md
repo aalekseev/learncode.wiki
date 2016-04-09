@@ -99,3 +99,18 @@ is middle between strict and dynamic typing
 ### Prevent default
 
 `func_on_submit: function(event){ event.preventDefault; }`
+
+### Containers vs UI Components
+
+`components/`
+
+`containers/`
+
+Containers has business logic in it. and render state is for rendering ui
+
+    render (
+        <Profile
+            name={this.props.name}
+            route={this.context.route} />
+    )
+
