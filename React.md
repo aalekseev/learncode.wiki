@@ -29,7 +29,7 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
             <Route path="/" component={Main}> // this component will be on all pages
                 <IndexRoute component={Home}/> // this route will if route not match anything listing below
                 <Route path="playerOne" header="PlayerOne" component={PromptContainer}/> // we can pass a prop to component {this.props.router.header}
-                <Route path="playerTwo/:playerOne" component={PromptContainer}/>
+                <Route path="playerTwo/:playerOne" component={PromptContainer}/> // this.props.routeParams.playerOne
                 ... etc
             </Route>
         </Router>
@@ -83,3 +83,19 @@ is middle between strict and dynamic typing
                 style={styles.facebook} />)
         }
     });
+
+### Link
+`var Link = require('react-router').Link`
+
+`<link to="/playerOne"><button>Go</button></Link>`
+
+### 123
+`onClick={this.update_state}`, `onChange={this.update_state}`, `onSubmit={this.update}`
+
+`this.setState({username: 'Go'})`
+
+`func_on_change: function(event){ this.setState({username: event.target.value; }) }`
+
+### Prevent default
+
+`func_on_submit: function(event){ event.preventDefault; }`
