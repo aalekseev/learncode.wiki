@@ -13,6 +13,8 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
 
 `npm install --save react-router`
 
+`app/config/routers.js` config routers in React
+
     <Router history={hashHistory}>
         <Route path="/" component={Main}>
             <IndexRoute component={Home}/>
