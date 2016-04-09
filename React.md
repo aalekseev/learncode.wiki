@@ -63,4 +63,23 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
 
     ReactDOM.render(<HelloWorld name='Tyler' />, document.getElementById('app'))
 
+## PropTypes
+is middle between strict and dynamic typing
 
+    var React = require('react')
+    var PropTypes = React.PropTypes
+    var Icon = React.createClass({
+        propTypes: {
+            name: PropTypes.string.isRequired,
+            size: PropTypes.number.isRequired,
+            color: PropTypes.string.isRequired,
+            style: PropTypes.object
+        },
+        render: function(){
+            return (<Icon
+                name='fontawesome|facebook-square'
+                size={70}
+                color='#3b5998'
+                style={styles.facebook} />)
+        }
+    });
