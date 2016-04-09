@@ -48,6 +48,6 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
 
     var React = require('react');
     var ReactDom = require('react-dom');
-    var routes = require('conf/roots');
+    var routes = require('./config/roots');
 
     ReactDom.render(routes, document.getElementById('app'));
