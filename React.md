@@ -15,11 +15,23 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
 
 `app/config/routers.js` config routers in React
 
-    <Router history={hashHistory}>
-        <Route path="/" component={Main}>
-            <IndexRoute component={Home}/>
-            <Route path="playerOne" component={PromptContainer}/>
-            <Route path="playerTwo/:playerOne" component={PromptContainer}/>
-            ... etc
-        </Route>
-    </Router>
+
+    var React = require('react'),
+        ReactRouter = require('react-router'),
+        Router = ReactRouter.Router,
+        Route = ReactRouter.Route,
+        IndexRoute = ReactRouter.IndexRoute,
+        Main = require('../components/Main'),
+        Home = require('../components/Home');
+    var routes = (
+        <Router history={hashHistory}>
+            <Route path="/" component={Main}>
+                <IndexRoute component={Home}/>
+                <Route path="playerOne" component={PromptContainer}/>
+                <Route path="playerTwo/:playerOne" component={PromptContainer}/>
+                ... etc
+            </Route>
+        </Router>
+        )
+
+    module.exports routes;
