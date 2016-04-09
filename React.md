@@ -21,6 +21,7 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
         Router = ReactRouter.Router,
         Route = ReactRouter.Route,
         IndexRoute = ReactRouter.IndexRoute,
+        hashHistory = ReactRouter.hashHistory,
         Main = require('../components/Main'),
         Home = require('../components/Home');
     var routes = (
