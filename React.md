@@ -52,3 +52,15 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
     var routes = require('./config/roots');
 
     ReactDom.render(routes, document.getElementById('app'));
+
+## Stainless Functional Component
+
+    function HelloWorld (props) {
+        return (
+              <div>Hello {props.name}</div>
+        )
+    }
+
+    ReactDOM.render(<HelloWorld name='Tyler' />, document.getElementById('app'))
+
+
