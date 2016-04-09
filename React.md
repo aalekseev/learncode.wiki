@@ -120,3 +120,16 @@ Containers has business logic in it. and render state is for rendering ui
             route={this.context.route} />
     )
 
+## Set some default props
+
+  var Loading = React.createClass({
+    getDefaultProps: function () {
+      return {
+        text: 'Loading'
+      }
+    },
+    render: function () {
+      ...
+    }
+  })
+
