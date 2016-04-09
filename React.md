@@ -35,3 +35,19 @@ Also can be acessed as `{this.props.children}` == `[<Subchild />, <SubSub />]`
         )
 
     module.exports routes;
+
+`components/Home.js`
+
+    var React = require('react')
+
+    var Home = React.createClass({render: function(){ return <div>Home</div>; }});
+
+    module.exports = Home;
+
+`index.js`
+
+    var React = require('react');
+    var ReactDom = require('react-dom');
+    var routes = require('conf/roots');
+
+    ReactDom.render(routes, document.getElementById('app'));
