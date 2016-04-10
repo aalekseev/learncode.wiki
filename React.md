@@ -194,7 +194,7 @@ Containers has business logic in it. and render state is for rendering ui
             ....
     });
 
-`this.context.router.push({pathname: '/buttle', query: {someProp: 1, anotherProp: 2}})`
+`this.context.router.push({pathname: '/buttle', query: {someProp: 1, anotherProp: 2}}, state: { playersInfo: this.state.playersInfo})`
 
 get query from route object `this.props.location.query`
 
@@ -234,3 +234,28 @@ get query from route object `this.props.location.query`
 ## Window Binding
 
 if we invoke say name without context - context will be - WINDOW. so if we `window.name = 'Alex'` and then `sayName()`, it will be 'Alex'
+
+## Axios
+`npm install --save axios`
+
+`utils/githubHelpers.js`
+
+    var axios = require('axios');
+    var param = "?client_id" + id + "&client_secret" + secret;
+    function getUserInfo(username){
+        // returns promis
+        return axios.get('https://api.github.com/users/' + username + param);
+    }
+
+    
+    var helpers = {
+        getPlayersInfo: function(players){
+            return axios.all(
+                // returns array of promises
+                players.map(function(username){ return getUserInfo(username); })
+                // when promises are done - return result
+            ).then(function(info){ return info.map(function(user){ return user.data; }); }).catch(function(err){ console.warn('Error in getPlayersInfo', err) });
+        }
+    };
+
+    module.exports = helpers;
