@@ -222,3 +222,15 @@ get query from route object `this.props.location.query`
 `APPLY` is like `*args` in python `sayName.apply(person, args_array)`, also invokes function
 
 `BIND` returns function that can be called later `var newFunc = sayName.bind(person, arg1, arg2)`
+
+## New Binding
+
+    // Constructor
+    var Animal = function(name){
+        // this = {}
+        this.name = name
+    };
+
+## Window Binding
+
+if we invoke say name without context - context will be - WINDOW. so if we `window.name = 'Alex'` and then `sayName()`, it will be 'Alex'
