@@ -207,3 +207,18 @@ get query from route object `this.props.location.query`
             }
         },
     });
+
+## Binding & this keyword
+
+###Implicit binding
+
+`var person = {name: "anton", sayName: function(){ console.log(this.name); }};`
+
+### Explicit Binding
+`CALL`, `APPLY`, `BIND`
+
+`CALL` invokes function with context and args `sayName.call(person, arg1, arg2)`
+
+`APPLY` is like `*args` in python `sayName.apply(person, args_array)`, also invokes function
+
+`BIND` returns function that can be called later `var newFunc = sayName.bind(person, arg1, arg2)`
