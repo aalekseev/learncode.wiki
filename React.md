@@ -259,3 +259,54 @@ if we invoke say name without context - context will be - WINDOW. so if we `wind
     };
 
     module.exports = helpers;
+
+## How Tyler works with styles
+
+`styles/styles.js`
+
+    var styles = { transparentBg: {opacity: 0 }};
+    module.exports = styles;
+
+`var styles = require('../styles')`
+
+`style = {styles.transparentBg}`
+
+## Templating
+
+    <div>
+        {user.name && <li>User: {user.name}</li>}
+
+## Animation
+
+`npm install --save react-addons-css-transition-group`
+
+For webpack
+
+`npm install --save-dev css-loader style-loader`
+
+With this we can make `require('../main.css')` and this style will be applied on this component
+
+    module: {
+        loaders: [
+            {test: /\.js$/, include: __dirname + '/app', loader: 'babel-loader'},
+            {test: /\.css$/, loader: 'style-loader!css-loader'}
+        ]
+    }
+
+
+    var ReactCssTransitionGroup = require('react-addons-css-transition-group');
+    require('../main.css');
+
+    return(
+        <ReactCssTransitionGroup
+            transitionName="appear"
+            transitionEnterTimeout={500}
+            transitionLeaveTimeout={500}>
+            {this.props.children}
+       <ReactCssTransitionGroup />
+    )
+
+## React Clone Element
+Allow clone element and ad to it new props
+
+`{React.cloneComponent(this.props.children, {key: this.props.location.pathname})}`
