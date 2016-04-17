@@ -10,6 +10,7 @@ Table of Contents:
     - [[ Django Test | Django Test ]]
 - [[ Frontend | Frontend ]]
   - [[ Flexbox | Flexbox ]]
+  - [[ Css Regression Tests | BackstopJs css regression testing ]]
 - Javascript
   - [[ Angular | Angular ]]
   - [[ Backbone | Backbone ]]
