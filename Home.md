@@ -10,9 +10,10 @@ Table of Contents:
     - [[ Django Test | Django Test ]]
 - [[ Frontend | Frontend ]]
   - [[ Flexbox | Flexbox ]]
-- [[Javascript | Javascript]]
+- Javascript
   - [[ Angular | Angular ]]
   - [[ Backbone | Backbone ]]
+  - [[ React | React ]]
 - [[ ServerSide | ServerSide ]]
   - [[Docker | Docker ]]
   - [[Vagrant | Vagrant ]]
