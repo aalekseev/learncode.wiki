@@ -6,6 +6,7 @@ Table of Contents:
   - [[Flask | Flask]]
   - [[Django | Django ]]
     - [[ Django & Django CMS plugins | Django & Django CMS plugins ]]
+    - [[ Django Debuging | Django Debuging ]]
 - [[ Frontend | Frontend ]]
   - [[ Flexbox | Flexbox ]]
 - [[Javascript | Javascript]]
