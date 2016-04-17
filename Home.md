@@ -22,3 +22,4 @@ Table of Contents:
 - CMD
   - [[ Tmux | Tmux ]]
   - [[ TaskWarrior | TaskWarrior ]]
+  - [[ Git | Git ]]
