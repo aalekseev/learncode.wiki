@@ -24,3 +24,5 @@ Table of Contents:
   - [[ Tmux | Tmux ]]
   - [[ TaskWarrior | TaskWarrior ]]
   - [[ Git | Git ]]
+  - [[ Vim | Vim ]]
+  - [[ Virtualenv | Virtualenv ]]
