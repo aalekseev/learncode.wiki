@@ -20,3 +20,4 @@ Table of Contents:
   - [[ PostgreSql | PostgreSql ]]
 - CMD
   - [[ Tmux | Tmux ]]
+  - [[ TaskWarrior | TaskWarrior ]]
