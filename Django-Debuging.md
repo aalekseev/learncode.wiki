@@ -6,6 +6,8 @@ Add to view function/file
 
 `import pdb; pdb.set_trace()`
 
+![PDB Cheatsheet](https://raw.githubusercontent.com/nblock/pdb-cheatsheet/master/pdb-cheatsheet.png)
+
 - [Using PDB with Django](https://mike.tig.as/blog/2010/09/14/pdb/)
 
 # [Django-pdb](https://github.com/tomchristie/django-pdb)
