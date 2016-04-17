@@ -7,6 +7,7 @@ Table of Contents:
   - [[Django | Django ]]
     - [[ Django & Django CMS plugins | Django & Django CMS plugins ]]
     - [[ Django Debuging | Django Debuging ]]
+    - [[ Django Test | Django Test ]]
 - [[ Frontend | Frontend ]]
   - [[ Flexbox | Flexbox ]]
 - [[Javascript | Javascript]]
@@ -17,3 +18,5 @@ Table of Contents:
   - [[Vagrant | Vagrant ]]
 - [[ DataBase | DataBase ]]
   - [[ PostgreSql | PostgreSql ]]
+- CMD
+  - [[ Tmux | Tmux ]]
