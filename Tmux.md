@@ -57,3 +57,7 @@ thoughtrobot .file
 `pip install tmuxp`
 
 `tmuxp load .`
+
+## Links
+- [About tmux](http://tmuxp.readthedocs.org/en/latest/about_tmux.html)
+- [Tmux cheatsheet](https://gist.github.com/MohamedAlaa/2961058)
