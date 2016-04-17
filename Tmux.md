@@ -53,3 +53,5 @@ thoughtrobot .file
     set -g status-left ''
     set -g status-right ''
 
+## Tmuxp
+`pip install tmuxp`
