@@ -55,3 +55,5 @@ thoughtrobot .file
 
 ## Tmuxp
 `pip install tmuxp`
+
+`tmuxp load .`
