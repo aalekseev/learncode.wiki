@@ -12,6 +12,7 @@
 - [Getting Started With Rx.js: A Gentle Introduction](http://www.barbarianmeetscoding.com/blog/2016/04/11/getting-started-with-rx-dot-js/)
 - [Flux for stupid people](http://blog.andrewray.me/flux-for-stupid-people/)
 - [Complete Intro to React](http://btholt.github.io/complete-intro-to-react/)
+- [Server-Side rendering react components with Python](https://github.com/markfinger/python-react)
 
 ## React
 
@@ -264,7 +265,6 @@ if we invoke say name without context - context will be - WINDOW. so if we `wind
         return axios.get('https://api.github.com/users/' + username + param);
     }
 
-    
     var helpers = {
         getPlayersInfo: function(players){
             return axios.all(
