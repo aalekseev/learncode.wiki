@@ -10,7 +10,7 @@
 - [Demystifying React Components State](http://www.sitepoint.com/demystifying-react-components-state/)
 - [Tutorial: Let’s Build a Redux Powered React Application](https://stormpath.com/blog/build-a-redux-powered-react-application/)
 - [Getting Started With Rx.js: A Gentle Introduction](http://www.barbarianmeetscoding.com/blog/2016/04/11/getting-started-with-rx-dot-js/)
-
+- [Flux for stupid people](http://blog.andrewray.me/flux-for-stupid-people/)
 
 
 ## React
