@@ -1,6 +1,8 @@
 ## Resources
 
 - [Webpack the confusing parts](https://medium.com/@rajaraodv/webpack-the-confusing-parts-58712f8fcad9#.9ui0avh17)
+- [Decoding Webpack config](http://eatcodeplay.com/decoding-webpack-config/)
+
 
 ## Misc
 
