@@ -13,6 +13,8 @@
 - [Flux for stupid people](http://blog.andrewray.me/flux-for-stupid-people/)
 - [Complete Intro to React](http://btholt.github.io/complete-intro-to-react/)
 - [Server-Side rendering react components with Python](https://github.com/markfinger/python-react)
+- [Universal React with server-side rendering](https://medium.com/@firasd/quick-start-tutorial-universal-react-with-server-side-rendering-76fe5363d6e#.61nsi5r3v)
+- [Testing in React](https://medium.com/javascript-inside/testing-in-react-getting-off-the-ground-5f569f3088a#.ohi3hj213)
 
 ## React
 

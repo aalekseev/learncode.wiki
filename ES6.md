@@ -1,6 +1,7 @@
 ## Resources
 
 - [Slides by Wes Bos](http://wesbos.github.io/ES6-Talk/#1)
+- [ES6 overview by ponyfoo](https://ponyfoo.com/articles/es6)
 
 ## Learn
 
