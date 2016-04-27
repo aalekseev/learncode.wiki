@@ -1,3 +1,7 @@
+## Resources
+- [Tmux copy paste on OsX](https://robots.thoughtbot.com/tmux-copy-paste-on-os-x-a-better-future)
+- [Tmux shortcuts from Ali](https://gist.github.com/MohamedAlaa/2961058)
+
 ## Keybindings
 - `C-b "` split horisontally
 - `C-b %` split vertically
