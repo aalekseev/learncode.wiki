@@ -1,4 +1,11 @@
 # Crazy Git
+
+## Resources
+### Git hooks
+- [husky](https://github.com/typicode/husky)
+- [example gist](https://gist.github.com/wacko/62560b45c1d191859d6b)
+- [atlassian git hooks explanation](https://www.atlassian.com/git/tutorials/git-hooks/local-hooks)
+
 ## Only include certain files
 
     # .gitignore
