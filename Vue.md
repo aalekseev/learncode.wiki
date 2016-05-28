@@ -222,9 +222,11 @@ How to deal with it
 </ul>```
 
 ### Range
-```<div>
+```
+<div>
   <span v-for="n in 10">{{ n }} </span>
-</div>```
+</div>
+```
 
 ### Methods
 To access an event
