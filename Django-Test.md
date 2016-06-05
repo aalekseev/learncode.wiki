@@ -1,3 +1,14 @@
+# Fresh Start on Tests! )
+1. pip install django-nose, factory-boy
+2. local.py
+    ```
+    base.INSTALLED_APPS += ['django_nose']
+    TEST_RUNNER = 'django_nose.NoseTestSuiteRunner'
+    ```
+
+## Django cms
+
+
 - WebTest
 - FuctoryBoy
 - LiveServerTestCase
