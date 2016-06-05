@@ -1,10 +1,18 @@
 # Fresh Start on Tests! )
-1. pip install django-nose, factory-boy
+1. pip install `django-nose`, `factory-boy`, `coverage`
 2. local.py
     ```
     base.INSTALLED_APPS += ['django_nose']
     TEST_RUNNER = 'django_nose.NoseTestSuiteRunner'
     ```
+
+for running test with coverage `./manage.py test --with-coverage`
+
+for using previous db `./manage.py test --keepdb`
+
+coverage report `coverage report`
+
+exclude folders from coverage report `coverage report -omit=venv/\*`
 
 ## Django cms
 
